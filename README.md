@@ -16,23 +16,28 @@ the goal of this project is to develop a simple automated system that can analyz
 ### Requirements
 * Python 3.x
 * Visual studio code or any python supported IDE
+* Streamlit
+* SpaCy
 No external Python libraries are required apart from Python's built-in re module.
 
 ### Steps
-1. Download the project.
-2. Open the project folder in visual studio code.
-3. The following files should be present:
-Knowledge_base.py
-Preprocessing.py
-Extracter.py
-main.py
-README.md
-4. Open the terminal in the project folder.
-5. Run:
-python main.py
-6. Enter the resume text when prompted:
-Enter resume:
-7. Press enter to view the extracted information.
+* Download or clone the project.
+* Open the project folder in Visual Studio Code.
+* Make sure these files are present:
+-->Knowledge_base.py
+-->Preprocessing.py
+-->Extractor.py
+-->main.py
+-->dashboard.py
+-->requirements.txt
+-->README.md
+* Open the terminal in the project folder.
+* Install the required packages:
+-->pip install -r requirements.txt
+-->Run the web dashboard: streamlit run dashboard.py
+* Open the local link shown in the terminal, usually:
+http://localhost:8501
+* Paste resume text into the dashboard and click Analyze Resume.
 
 ## 4. Dataset Used
 This project does not use an external dataset.It uses a manually created knowledge base containing commonly used:
@@ -93,6 +98,11 @@ Skills:
 
 ### Programming Language
 * Python
+### Framework
+* Streamlit - web dashboard interface
+### Libraries
+* spaCy - natural language processing support
+* re - regular expressions
 ### Python Concepts
 * Dictionaries
 * Functions
