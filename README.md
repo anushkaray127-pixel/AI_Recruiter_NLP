@@ -201,3 +201,6 @@ Although the current version uses predefined keyword matching, it can serve as a
 
 ## Screenshots
 ![alt text](image.png)
+
+## Live Demo
+[Open the AI Resume Analyzer](https://airecruiternlp-novkwskg7b2clcrrmet7r7.streamlit.app/)
